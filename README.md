@@ -152,22 +152,6 @@ Examples of insights generated include:
 
 ---
 
-## 📊 Dashboard Preview
-
-(Add screenshots of your Power BI dashboard here)
-
-Example:
-
-```
-Dashboard/
-    dashboard_page1.png
-    dashboard_page2.png
-
-
-```
-
----
-
 ## 📁 Project Structure
 
 ```
@@ -203,7 +187,7 @@ Retail-Customer-Analytics/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/retail-customer-analytics.git
+git clone https://github.com/GohuleshwarA/Customer_Shopping_Behavior_Analysis.git
 ```
 
 ### Install Required Python Libraries
