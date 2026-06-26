@@ -1,2 +1,2 @@
 # Customer_Shopping_Behavior_Analysis
-Data Analytics Project that analyzing the customer behavior on retail store and showcasing trends using Python, SQL and Power BI 
+Data Analytics Project that analyzing the customer behavior based retail store dataset and showcasing trends using Python, SQL and Power BI 
